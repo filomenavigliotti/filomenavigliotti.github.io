@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filomena Vigliotti | Cyber Security Engineer</title>
+    <!-- Font Monospace per l'effetto terminale -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="terminal-container">
+        <div class="terminal-header">
+            <span class="btn close"></span>
+            <span class="btn minimize"></span>
+            <span class="btn expand"></span>
+        </div>
+        <div class="terminal-body">
+            <p id="typing-text"></p>
+            <span class="cursor">_</span> <!-- Eccolo! Il cursore lampeggiante -->
+            
+            <div id="projects-section" class="nascosto">
+                <br><br>
+                <p class="comando-ls">root@portfolio:~# ls -l ./progetti_e_writeups</p>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Progetto 1 -->
+                    <a href="https://github.com/filomenavigliotti/RedTeam-BlueTeam-IoT-Infrastructure" class="project-card">
+                        <h3>Red Team and Blue Team in Iot Infrastructure</h3>
+                        <p>Designed a network infrastructure and simulated an advanced attack leveraging web vulnerabilities (RCE), Docker Escape, and ARP Spoofing to compromise physical sensors (Arduino). Developed the defensive counterpart (SOC) by integrating a NIDS (Snort), honeypots, and a SIEM (Wazuh) for real-time alert correlation.</p>
+                    </a>
+
+                    <!-- Progetto 2 -->
+                    <a href="https://github.com/filomenavigliotti/SystemSecurity-WebPrivacy" class="project-card">
+                        <h3>System Security & Web Privacy Project</h3>
+                        <p>Designed and developed a secure microservices ecosystem (Docker) for managing sensitive healthcare data. Implemented IAM architectures (Keycloak), centralized secret management (HashiCorp Vault), and end-to-end encryption. Conducted threat analysis using the STRIDE framework and ensured alignment with NIST SP 800-53 security standards.</p>
+                    </a>
+
+                    <!-- Progetto 3 -->
+                    <a href="https://github.com/filomenavigliotti/3D-Printed-Robotic-Dog" class="project-card">
+                        <h3>Control System for a Robotic Dog</h3>
+                        <p>Developed a control system for a robotic dog designed for assistance purposes. Performed 3D printing and mechanical assembly of the robotic components. Implemented an Arduino-based system for motion control and obstacle detection.</p>
+                    </a>
+
+                    <!-- Progetto 4 -->
+                    <a href="https://github.com/filomenavigliotti/HandMoving" class="project-card">
+                        <h3>Robotic Hand Control System</h3>
+                        <p>Developed a control system for a 3D-printed robotic hand. Performed the 3D printing and mechanical assembly of the physical components. Implemented the firmware in VHDL to handle precise motion control via an FPGA.</p>
+                    </a>
+                    
+                </div>
+            </div>
+        </div> <!-- Chiusura del terminal-body -->
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
